@@ -19,6 +19,6 @@ plugins:
   - jekyll-default-layout
   - jekyll-titles-from-headings
 cobbler:
-  version: 4.0.0
-  released: 2026-11-27
-  versions: [4.0.0]
+  version: 4.0.1
+  released: 2026-11-29
+  versions: [4.0.1]
